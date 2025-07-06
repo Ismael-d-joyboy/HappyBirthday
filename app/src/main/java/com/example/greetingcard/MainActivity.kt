@@ -40,6 +40,15 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
 
 @Preview(showBackground = true)
 @Composable
+fun BirthdayCardPreview() {
+    HappyBirthdayTheme {
+        Greeting("Ballo")
+    }
+}
+
+
+@Preview(showBackground = true)
+@Composable
 fun GreetingPreview() {
     HappyBirthdayTheme {
         Greeting("Android")
