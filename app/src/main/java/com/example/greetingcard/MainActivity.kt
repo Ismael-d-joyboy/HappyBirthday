@@ -25,10 +25,19 @@ class MainActivity : ComponentActivity() {
     }
 }
 
+@Composable
+fun GreetingText(message: String, modifier: Modifier = Modifier) {
+    Text(
+        text = message,
+        modifier = modifier
+    )
+}
+
+
 @Preview(showBackground = true)
 @Composable
 fun BirthdayCardPreview() {
     HappyBirthdayTheme {
-
+        GreetingText(message = "Happy Birthday Sam!")
     }
 }
